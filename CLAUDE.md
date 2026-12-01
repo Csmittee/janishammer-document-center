@@ -1,7 +1,8 @@
 # CLAUDE.md — janishammer-document-center
-> Version 1.3 — 2026-11-10
-> Changes: per-business view — a site or service links to /?b=<business id> or to a stable document address, never to the full list at / (owner, session chat 2026-11-10); previous: link constraint — WF-12 stable document addresses may be linked from a site named in an order (first: /cookie-notice from SayCheer); cookie-notice added to the stable URLs (CC_SESSION_saycheer_cookie_v1b)
-> Previous: Version 1.2 — 2026-11-10 (link constraint — WF-12 stable document addresses may be linked from a site named in an order; cookie-notice added to the stable URLs (CC_SESSION_saycheer_cookie_v1b)). Earlier: Version 1.1 — 2026-11-03 (hosting line — Cloudflare Workers static assets (wrangler.jsonc), not a Pages project). Earlier: Version 1.0 — 2026-11-03 (seed, CC_SESSION_docs_center_v1)
+> Version 1.4 — 2026-12-01
+> Changes: Standard line (CC_PROMPT_wh_v0.13_cascade_v1.0)
+> Previous: Version 1.3 — 2026-11-10 (per-business view — a site or service links to /?b=<business id> or to a stable document address, never to the full list at / (owner, session chat 2026-11-10); previous: link constraint — WF-12 stable document addresses may be linked from a site named in an order (first: /cookie-notice from SayCheer); cookie-notice added to the stable URLs (CC_SESSION_saycheer_cookie_v1b)). Earlier: Version 1.2 — 2026-11-10 (link constraint — WF-12 stable document addresses may be linked from a site named in an order; cookie-notice added to the stable URLs (CC_SESSION_saycheer_cookie_v1b)). Earlier: Version 1.1 — 2026-11-03 (hosting line — Cloudflare Workers static assets (wrangler.jsonc), not a Pages project). Earlier: Version 1.0 — 2026-11-03 (seed, CC_SESSION_docs_center_v1)
+> Standard: White House v0.13 (via janishammer-central WH_STANDARD.md)
 
 Project: Janishammer Document Center — https://docs.janishammer.com (Cloudflare Workers static assets, auto-deploy from main, no build command; config: wrangler.jsonc, .assetsignore).
 Purpose: hidden reference site for business documents (rental rules, consent, privacy, agreements). Rules live in janishammer-central (START_HERE.md, RULES.md; house rule WF-12 in RULES-workflow.md).
